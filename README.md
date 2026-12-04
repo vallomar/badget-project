@@ -31,23 +31,28 @@ Voici les entités du projet (en cours d’implémentation) :
 
 ## 🚀 Lancer l’application
 
+Prérequis : Java 17, Maven, Node.js avec npm, Angular CLI (`ng`) et un serveur MySQL.
+
 ### 🔧 Backend (Spring Boot)
 
 ```bash
 cd backend
 mvn spring-boot:run
+```
 
-### 🔧 frontend (angular)
+### 🔧 Frontend (Angular)
+
+```bash
 cd frontend
 npm install
 ng serve
+```
+
 L’interface sera disponible sur : http://localhost:4200
 
+## 🌿 Git (commandes utiles)
 
-
-
-### 🔧 Git (commands)
-
+```bash
 # Initialiser un dépôt Git
 git init
 
@@ -58,11 +63,14 @@ git remote add origin https://github.com/votre-utilisateur/nom-du-repo.git
 git add .
 git commit -m "Message de commit"
 git push -u origin main
+```
 
+### Branches
 
-### branches:
+```bash
 git checkout -b nom-du-branche
 git checkout nom-du-branche
 git push -u origin nom-du-branche
 git checkout main
 git merge nom-du-branche
+```
